@@ -1,4 +1,5 @@
-[Send](https://github.com/ProjectBubblez/bubblez.js/wiki/Send)
+[Home](https://github.com/ProjectBubblez/bubblez.js/wiki)
+| [Send](https://github.com/ProjectBubblez/bubblez.js/wiki/Send)
 | [Reply](https://github.com/ProjectBubblez/bubblez.js/wiki/Reply)
 | [getUser](https://github.com/ProjectBubblez/bubblez.js/wiki/getUser)
 | [getPost](https://github.com/ProjectBubblez/bubblez.js/wiki/getPost)
